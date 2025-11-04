@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604948593011",
+    "project_id": "c-m-c-companion-eq9sfn",
+    "storage_bucket": "c-m-c-companion-eq9sfn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604948593011:android:8f2e0129b27decd155ad06",
+        "android_client_info": {
+          "package_name": "com.mycompany.cmccompanion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvuz8oVdBOORVhvF4jXakpErhoa0yw97s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
